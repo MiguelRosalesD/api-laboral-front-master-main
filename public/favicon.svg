@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Fondo -->
+  <rect width="100" height="100" fill="#1e293b" rx="20"/>
+  
+  <!-- Símbolo de código <> -->
+  <g stroke="#3b82f6" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- < izquierdo -->
+    <polyline points="40,30 25,50 40,70"/>
+    <!-- > derecho -->
+    <polyline points="60,30 75,50 60,70"/>
+  </g>
+  
+  <!-- Punto verde (piloto) -->
+  <circle cx="80" cy="20" r="6" fill="#22c55e"/>
+</svg>
